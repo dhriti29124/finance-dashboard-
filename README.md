@@ -4,7 +4,8 @@ A web-based personal finance dashboard that helps users **analyze, categorize, a
 
 Built to handle **real-world financial data** with clean parsing, merchant normalization, and visual insights.
 
-🌐 **Live Demo:** https://finance-dashboard-dhriti.vercel.app
+🌐 **Live Demo:** https://finance-dashboard-vmi4.vercel.app
+📂 **GitHub Repository:** https://github.com/dhriti29124/finance-dashboard
 
 ---
 
@@ -83,7 +84,7 @@ This project prioritizes **data integrity over brittle OCR parsing**.
 ## 🚀 Getting Started (Local Setup)
 
 ```bash
-git clone https://github.com/your-username/finance-dashboard.git
+git clone https://github.com/dhriti29124/finance-dashboard.git
 cd finance-dashboard
 npm install
 npm run dev
